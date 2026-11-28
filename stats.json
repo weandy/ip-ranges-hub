@@ -13,10 +13,10 @@
   "fastly": 24,
   "gcore": 980,
   "google": 1153,
-  "google_cdn": 1451,
+  "google_cdn": 1445,
   "hetzner": 100,
-  "oracle": 4979,
-  "ovh": 818,
+  "oracle": 4980,
+  "ovh": 826,
   "scaleway": 30,
-  "vultr": 5500
+  "vultr": 5504
 }
