@@ -7,16 +7,16 @@
   "cdn77": 510,
   "cloudflare": 22,
   "cloudfront": 510,
-  "cogent": 4568,
+  "cogent": 4696,
   "contabo": 612,
-  "datacamp": 4601,
+  "datacamp": 4607,
   "fastly": 24,
-  "gcore": 980,
+  "gcore": 981,
   "google": 1153,
   "google_cdn": 1445,
   "hetzner": 100,
-  "oracle": 4962,
-  "ovh": 827,
+  "oracle": 4919,
+  "ovh": 829,
   "scaleway": 30,
-  "vultr": 5430
+  "vultr": 5344
 }
