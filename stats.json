@@ -1,13 +1,13 @@
 {
   "akamai": 9824,
-  "aws": 11547,
+  "aws": 11548,
   "azure": 70810,
   "azure_frontdoor": 559,
   "bunny": 48,
   "cdn77": 513,
   "cloudflare": 22,
   "cloudfront": 510,
-  "cogent": 4674,
+  "cogent": 4677,
   "contabo": 613,
   "datacamp": 4641,
   "fastly": 24,
@@ -15,8 +15,8 @@
   "google": 1153,
   "google_cdn": 1437,
   "hetzner": 100,
-  "oracle": 4907,
+  "oracle": 4916,
   "ovh": 827,
   "scaleway": 30,
-  "vultr": 4174
+  "vultr": 4170
 }
