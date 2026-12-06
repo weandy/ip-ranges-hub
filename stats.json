@@ -9,14 +9,14 @@
   "cloudfront": 510,
   "cogent": 4677,
   "contabo": 613,
-  "datacamp": 4645,
+  "datacamp": 4655,
   "fastly": 24,
   "gcore": 972,
   "google": 1153,
   "google_cdn": 1437,
   "hetzner": 100,
   "oracle": 4920,
-  "ovh": 828,
+  "ovh": 830,
   "scaleway": 30,
-  "vultr": 4145
+  "vultr": 4055
 }
