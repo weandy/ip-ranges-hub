@@ -1,6 +1,6 @@
 {
   "akamai": 9824,
-  "aws": 11548,
+  "aws": 11553,
   "azure": 70810,
   "azure_frontdoor": 559,
   "bunny": 48,
@@ -9,14 +9,14 @@
   "cloudfront": 510,
   "cogent": 4677,
   "contabo": 613,
-  "datacamp": 4655,
+  "datacamp": 4660,
   "fastly": 24,
-  "gcore": 972,
+  "gcore": 970,
   "google": 1153,
   "google_cdn": 1437,
   "hetzner": 100,
   "oracle": 4920,
   "ovh": 830,
   "scaleway": 30,
-  "vultr": 4055
+  "vultr": 4002
 }
