@@ -1,6 +1,6 @@
 {
   "akamai": 9835,
-  "aws": 11620,
+  "aws": 11622,
   "azure": 65161,
   "azure_frontdoor": 559,
   "bunny": 50,
@@ -18,5 +18,5 @@
   "oracle": 5106,
   "ovh": 839,
   "scaleway": 30,
-  "vultr": 2616
+  "vultr": 2614
 }
