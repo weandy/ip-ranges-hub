@@ -9,7 +9,7 @@
   "cloudfront": 514,
   "cogent": 4722,
   "contabo": 613,
-  "datacamp": 4931,
+  "datacamp": 4932,
   "fastly": 24,
   "gcore": 969,
   "google": 1169,
@@ -18,5 +18,5 @@
   "oracle": 5119,
   "ovh": 844,
   "scaleway": 30,
-  "vultr": 2412
+  "vultr": 2410
 }
