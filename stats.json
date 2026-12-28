@@ -1,5 +1,5 @@
 {
-  "akamai": 9831,
+  "akamai": 9830,
   "aws": 11628,
   "azure": 65222,
   "azure_frontdoor": 559,
@@ -9,7 +9,7 @@
   "cloudfront": 514,
   "cogent": 4722,
   "contabo": 613,
-  "datacamp": 4932,
+  "datacamp": 4933,
   "fastly": 24,
   "gcore": 969,
   "google": 1169,
@@ -18,5 +18,5 @@
   "oracle": 5118,
   "ovh": 844,
   "scaleway": 30,
-  "vultr": 2405
+  "vultr": 2401
 }
