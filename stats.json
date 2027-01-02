@@ -7,9 +7,9 @@
   "cdn77": 519,
   "cloudflare": 22,
   "cloudfront": 514,
-  "cogent": 4810,
+  "cogent": 4812,
   "contabo": 613,
-  "datacamp": 4825,
+  "datacamp": 4824,
   "fastly": 24,
   "gcore": 968,
   "google": 1169,
@@ -18,5 +18,5 @@
   "oracle": 5123,
   "ovh": 838,
   "scaleway": 30,
-  "vultr": 2445
+  "vultr": 2441
 }
